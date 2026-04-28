@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TrayBot", "TrayBot.csproj", "{B7CBE50E-738B-4192-8132-89CC03379D50}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestAnalyze", "..\TestAnalyze\TestAnalyze.csproj", "{7CAF7714-0D27-47CD-AF48-2C7813FC58C6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B7CBE50E-738B-4192-8132-89CC03379D50}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7CBE50E-738B-4192-8132-89CC03379D50}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7CBE50E-738B-4192-8132-89CC03379D50}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7CBE50E-738B-4192-8132-89CC03379D50}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7CAF7714-0D27-47CD-AF48-2C7813FC58C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CAF7714-0D27-47CD-AF48-2C7813FC58C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CAF7714-0D27-47CD-AF48-2C7813FC58C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CAF7714-0D27-47CD-AF48-2C7813FC58C6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
